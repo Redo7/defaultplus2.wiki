@@ -3,725 +3,317 @@
 
 `Global font size: (px)` - 
 
-`User currency type:`
+`User currency type:` `Code (ex. USD)` `Symbol (ex. $)` - How should the currency be displayed on tips/donations?
 
-`Code (ex. USD)` - 
+This will display the currency you have set up on StreamElements
 
-`Symbol (ex. $)` - 
+`User currency position:` `Left of amount` `Right of amount` - Which side of the amount to display the currency on?
 
+`Chat direction:` `Ascending` `Descending` - Should the incoming messages go from top to bottom (`descending`), or bottom to top (`ascending`)
 
-`User currency position:`
+`Message gap: (px)` - How many pixels of empty space should be between each message?
 
-`Left of amount` - 
+`Chat padding: (px)` - How much empty space should there be around the edges of the widget?
 
-`Right of amount` - 
+It's good to set it to a decently big number to prevent clipping.
 
+`Message width:` `To 100% of widget width` `To fit message width` - Should the messages stretch to 100% of the width of the widget, or should they conform to the width of the message?
 
-`Chat direction:`
+`# of messages visible simultaneously:` - What's the max amount of messages that should be visible at once?
 
-`Ascending` - 
+Any message after that `#` would cause the oldest message to disappear.
 
-`Descending` - 
+`Hide after #s (999 to disable)` - How long should each message stay visible?
 
+`Smooth scroll duration:(ms, 0 to disable)` - How long should the shifting of existing take place?
 
-`Message gap: (px)` - 
+`Ignored users: (separated by comma)` - Names of users to ignore. E.g. `NightBot, Somebody123`
 
-`Chat padding: (px)` - 
+`Show pronouns` - Should a pronoun be visible next to the user's name?
 
-`Message width:`
+Pronouns are only visible while the setting is `on`, and only for users who connected their twitch account on https://pronouns.alejo.io
 
-`To 100% of widget width` - 
-
-`To fit message width` - 
-
-
-`# of messages visible simultaneously:` - 
-
-`Hide after #s (999 to disable)` - 
-
-`Smooth scroll duration:(ms, 0 to disable)` - 
-
-`Ignored users: (separated by comma)` - 
-
-`Show pronouns` - 
-
-`Show messages starting with "!"` - 
+`Show messages starting with "!"` - Should messages starting with `!` (most likely commands) show up on the widget?
 
 # Animations
-`Animation in:`
+`Animation in:` - The animation visible when a new messages comes in.
 
-`None` - 
+`Animation out:` - The animation visible when a message disappears. Either from `Hide after`, `# of messages visible simultaneously`, `Auto delete messages`, or when being removed by a moderator.
 
-`Back in - Down` - 
-
-`Back in - Left` - 
-
-`Back in - Right` - 
-
-`Back in - Up` - 
-
-`Bounce in` - 
-
-`Bounce in - Down` - 
-
-`Bounce in - Left` - 
-
-`Bounce in - Right` - 
-
-`Bounce in - Up` - 
-
-`Fade in` - 
-
-`Fade in - Down` - 
-
-`Fade in - Down big` - 
-
-`Fade in - Left` - 
-
-`Fade in - Left big` - 
-
-`Fade in - Right` - 
-
-`Fade in - Right big` - 
-
-`Fade in - Up` - 
-
-`Fade in - Up big` - 
-
-`Fade in - Top left` - 
-
-`Fade in - Top right` - 
-
-`Fade in - Bottom left` - 
-
-`Fade in - Bottom right` - 
-
-`Flip` - 
-
-`Flip in X` - 
-
-`Flip in Y` - 
-
-`Lightspeed in - Right` - 
-
-`Lightspeed in - Left` - 
-
-`Rotate in` - 
-
-`Rotate in - Left` - 
-
-`Rotate in - Right` - 
-
-`Rotate in - Up left` - 
-
-`Rotate in - Up right` - 
-
-`Jack in the box` - 
-
-`Roll in` - 
-
-`Zoom in` - 
-
-`Zoom in - Down` - 
-
-`Zoom in - Left` - 
-
-`Zoom in - Right` - 
-
-`Zoom in - Up` - 
-
-`Slide in - Down` - 
-
-`Slide in - Left` - 
-
-`Slide in - Right` - 
-
-`Slide in - Up` - 
-
-
-`Animation out:`
-
-`None` - 
-
-`Back out - Down` - 
-
-`Back out - Left` - 
-
-`Back out - Right` - 
-
-`Back out - Up` - 
-
-`Bounce out` - 
-
-`Bounce out - Down` - 
-
-`Bounce out - Left` - 
-
-`Bounce out - Right` - 
-
-`Bounce out - Up` - 
-
-`Fade out` - 
-
-`Fade out - Down` - 
-
-`Fade out - Down big` - 
-
-`Fade out - Left` - 
-
-`Fade out - Left big` - 
-
-`Fade out - Right` - 
-
-`Fade out - Right big` - 
-
-`Fade out - Up` - 
-
-`Fade out - Up big` - 
-
-`Fade out - Top left` - 
-
-`Fade out - Top right` - 
-
-`Fade out - Bottom left` - 
-
-`Fade out - Bottom right` - 
-
-`Flip out X` - 
-
-`Fade out Y` - 
-
-`Lightspeed out - Right` - 
-
-`Lightspeed out - Left` - 
-
-`Rotate out` - 
-
-`Rotate out - Left` - 
-
-`Rotate out - Right` - 
-
-`Rotate out - Up left` - 
-
-`Rotate out - Up right` - 
-
-`Hinge` - 
-
-`Roll out` - 
-
-`Zoom out` - 
-
-`Zoom out - Down` - 
-
-`Zoom out - Left` - 
-
-`Zoom out - Right` - 
-
-`Zoom out - Up` - 
-
-`Slide out - Down` - 
-
-`Slide out - Left` - 
-
-`Slide out - Right` - 
-
-`Slide out - Up` - 
-
-
-`Animation duration: (ms)` - 
+`Animation duration: (ms)` - The duration of the `Animation in`, and `Animation out`, as well as some of the `osu! Embed` animations
 
 # Auto Delete Messages
-`Delete messages before they get cut off` - 
+`Delete messages before they get cut off` - Should messages be automatically deleted before they reach the edge of the widget?
 
-`Auto delete distance: (px)` - 
+This applies the animation set in `Animation out`
+
+`Auto delete distance: (px)` - How many pixels before the edge of the widget should the message be removed?
 
 # Usernames
-`Username font size: (px)` - 
+`Username font size: (px)` - How big should the username be?
 
-`Username font weight:` - 
+`Username font weight:` - How thick should the username be?
 
-`Username letter spacing:` - 
+`Username letter spacing:` - What spacing should the username characters have?
 
-`Username text transform:`
+`Username text transform:` `None` `lowercase` `Capitalize` `UPPERCASE` - What capitalization should the usernames have?
 
-`None` - 
+`Username color source:` `Static color` `Role color` `Twitch chat color` - What should the color source of the usernames be?
 
-`lowercase` - 
+`Static color` - Color used when `Username color source` is set to `Static color`
 
-`Capitalize` - 
+`Regular viewer color` - Regular viewer color used when `Username color source` is set to `Role color`
 
-`UPPERCASE` - 
+`Subscriber color` - Subscriber color used when `Username color source` is set to `Role color`
 
+`VIP color` - VIP color used when `Username color source` is set to `Role color`
 
-`Username color source:`
+`Moderator color` - Moderator color used when `Username color source` is set to `Role color`
 
-`Static color` - 
+`Broadcaster color` - Broadcaster color used when `Username color source` is set to `Role color`
 
-`Role color` - 
+`Mention color source:` `Static color` `Role color` `Twitch chat color (Sender's)` - What should be the color source of the `@mentions`?
 
-`Twitch chat color` - 
+`Static mention BG` - Background color used when `Mention color source` is set to `Static color`
 
-
-`Static color` - 
-
-`Regular viewer color` - 
-
-`Subscriber color` - 
-
-`VIP color` - 
-
-`Moderator color` - 
-
-`Broadcaster color` - 
-
-`Mention color source:`
-
-`Static color` - 
-
-`Role color` - 
-
-`Twitch chat color (Sender's)` - 
-
-
-`Static mention BG` - 
-
-`Static mention text` - 
+`Static mention text` - Text color used when `Mention color source` is set to `Static color`
 
 # Messages
-`Show messages` - 
+`Show messages` - Should messages show up in the widget?
 
-`Message style:`
+`Message style:` `Regular` `Compact (Inline)` `Compact (Stacked)` - How should the messages look?
 
-`Regular` - 
+`Message alignment:` `Left` `Center` `Right` - Which side of the widget should the messages be aligned to?
 
-`Compact (Inline)` - 
+`Message content alignment:` `Left` `Center` `Right` - Which side of the message should its contents align to?
 
-`Compact (Stacked)` - 
+`Show replies` - Should replies be visible?
 
+`Role BG color:` - The background color of the role icon area
 
-`Message alignment:`
+`Message BG color:` - The background color of the message
 
-`Left` - 
+`Message text color:` - The text color of the message
 
-`Center` - 
+`Message font size: (px)` - How big should the message text be?
 
-`Right` - 
+`Message font weight:` - How thick should the message text be?
 
+`Message letter spacing:` - What spacing should the message characters have?
 
-`Message content alignment:`
+`Message word break:` - In what what should overflowing words go into another line?
+- `Break word` - Break in-between words
+- `Break all` - Break in-between characters
 
-`Left` - 
+`Emote size: (px)` - How big should the emotes be?
 
-`Center` - 
+`Emote only size: (px)` - How big should the emotes be in messages which contain only emotes?
 
-`Right` - 
+`Emote quality:` `Low` `Medium` `High` - What quality (resolution) should be used for emotes?
 
-
-`Show replies` - 
-
-`Role BG color:` - 
-
-`Message BG color:` - 
-
-`Message text color:` - 
-
-`Message font size: (px)` - 
-
-`Message font weight:` - 
-
-`Message letter spacing:` - 
-
-`Message word break:`
-
-`Break word` - 
-
-`Break all` - 
-
-
-`Emote size: (px)` - 
-
-`Emote only size: (px)` - 
-
-`Emote quality:`
-
-`Low` - 
-
-`Medium` - 
-
-`High` - 
-
-
-`Emote only quality:`
-
-`Low` - 
-
-`Medium` - 
-
-`High` - 
-
+`Emote only quality:` `Low` `Medium` `High` - What quality (resolution) should be used for emotes in messages which contain only emotes?
 
 # Role Icons
-`Subscriber icon source:`
+`Subscriber icon source:` `None` `Avatar` `Badge` `Icon` - What icon should the widget use for subscriber messages?
 
-`None` - 
+`VIP icon source:` `None` `Avatar` `Badge` `Icon` - What icon should the widget use for VIP messages?
 
-`Avatar` - 
+`Moderator icon source:` `None` `Avatar` `Badge` `Icon` - What icon should the widget use for moderator messages?
 
-`Badge` - 
+`Broadcaster icon source:` `None` `Avatar` `Badge` `Icon` - What icon should the widget use for broadcaster messages?
 
-`Icon` - 
+`Role icon size: (px)` - The size of the role icon when the `source` is set to `Role icon`
 
+`Badge/Avatar size: (px)` - The size of the role icon when the `source` is set to `Badge` or `Avatar`
 
-`VIP icon source:`
-
-`None` - 
-
-`Avatar` - 
-
-`Badge` - 
-
-`Icon` - 
-
-
-`Moderator icon source:`
-
-`None` - 
-
-`Avatar` - 
-
-`Badge` - 
-
-`Icon` - 
-
-
-`Broadcaster icon source:`
-
-`None` - 
-
-`Avatar` - 
-
-`Badge` - 
-
-`Icon` - 
-
-
-`Role icon size: (px)` - 
-
-`Badge/Avatar size: (px)` - 
-
-`Small badge/avatar size: (px)` - 
+`Small badge/avatar size: (px)` - The size of the role icon when the `source` is set to `Badge` or `Avatar` and the message style is set to any of the compact ones
 
 # Badges
-`Show all badges next to usernames` - 
+`Show all badges next to usernames` - Should all of the user's badges be visible next to their name?
 
-`Remove sub badge from all badges when it's used as a role icon` - 
+`Remove sub badge from all badges when it's used as a role icon` - Should the sub badge be removed from all badges if it's also set as the subscribers `Role icon source`?
 
-`Badge gap: (px)` - 
+`Badge gap: (px)` - How many pixels of empty space should there be between the badges
 
 # osu! integration
-`Show osu! beatmap embeds` - 
+`Show osu! beatmap embeds` - Should beatmaps from `https://osu.ppy.sh/beatmapsets/*` display the map info as an embed in the chat?
 
-`Embed style:`
+`Embed style:` `Type A (osu!web)` `Type B` `Type C` - The visual style of the embed
 
-`Type A (osu!web)` - 
+`Scroll text which is too long to display` - Should the text that's too long to fit within the available space be scrolling across?
 
-`Type B` - 
+`Scroll time: (s)` - How fast should the text scroll (if enabled)
 
-`Type C` - 
+`Embed graveyarded / pending / wip beatmaps` - Should `graveyarded` / `pending` / `wip` beatmaps be embedded?
 
+This is best kept off. People can embed maps with contents which could get you banned on twitch.
 
-`Scroll text which is too long to display` - 
+`Blacklisted beatmap sets: (IDs)` - Which beatmap set IDs should never embed?
 
-`Scroll time: (s)` - 
+`Blacklisted difficulties: (IDs)` - Which beatmap difficulties should never embed?
 
-`Embed graveyarded / pending / wip beatmaps` - 
+`Embed alignment:` `Left` `Center` `Right` - Which side of the widget should the embeds align to?
 
-`Blacklisted beatmap sets: (IDs)` - 
+`Show metadata in original language` - Should the songs metadata be displayed in the original language?
 
-`Blacklisted difficulties: (IDs)` - 
+e.g. `Imperial Circus Dead Decadence - Yomi yori Kikoyu, Koukoku no Tou to Honoo no Shoujo. [Kyouaku]` = `Imperial Circus Dead Decadence - 黄泉より聴こゆ、皇国の燈と焔の少女。[Kyouaku]`
 
-`Embed alignment:`
+`Stat 1` `Stat 2` `Stat 3` `Stat 4` - Which part of beatmap metadata should be displayed in each stat slot?
 
-`Left` - 
-
-`Center` - 
-
-`Right` - 
-
-
-`Show metadata in original language` - 
-
-`Stat 1:`
-
-`AR` - 
-
-`BPM` - 
-
-`CS` - 
-
-`HP` - 
-
-`OD` - 
-
-`SR` - 
-
-`Length` - 
-
-`Max combo` - 
-
-`Mapper` - 
-
-
-`Stat 2:`
-
-`AR` - 
-
-`BPM` - 
-
-`CS` - 
-
-`HP` - 
-
-`OD` - 
-
-`SR` - 
-
-`Length` - 
-
-`Max combo` - 
-
-`Mapper` - 
-
-
-`Stat 3:`
-
-`AR` - 
-
-`BPM` - 
-
-`CS` - 
-
-`HP` - 
-
-`OD` - 
-
-`SR` - 
-
-`Length` - 
-
-`Max combo` - 
-
-`Mapper` - 
-
-
-`Stat 4:`
-
-`AR` - 
-
-`BPM` - 
-
-`CS` - 
-
-`HP` - 
-
-`OD` - 
-
-`SR` - 
-
-`Length` - 
-
-`Max combo` - 
-
-`Mapper` - 
-
+Stats:
+- `AR` - Approach Rate
+- `BPM` - BPM (beats per minute) of the song
+- `CS` - Circle Size
+- `HP` - HP Drain
+- `OD` - Overall Difficulty (not star rating!)
+- `SR` - Star Rating
+- `Length` - Length of the song
+- `Max combo` - Max achievable combo
+- `Mapper` - Beatmapset owner
 
 # Redeems
-`Show redeems` - 
+`Show redeems` - Should twitch redeems be visible in the chat
 
-`Redeem text:` - 
+`Redeem text:` - Text format of the redeem message
 
-`Redeem alignment:`
+Options:
+- `usernameH` - Username with highlight
+- `username` - Username
+- `redeemH` - Redeem name with highlight
+- `usernameH` - Redeem name
 
-`Left` - 
+`Redeem alignment:` `Left` `Center` `Right` - Which side of the widget should the redeems align to?
 
-`Center` - 
+`Role BG color:` - Background color of the redeem
 
-`Right` - 
+`Redeem text color:` - Text color of the redeem
 
-
-`Role BG color:` - 
-
-`Redeem text color:` - 
-
-`Redeem highlight color:` - 
+`Redeem highlight color:` - Text color of the highlighted text
 
 # Alerts
-`Alert style:`
+`Alert style:` `Type A (Default+ 1.0)` `Type B (Default+ 2.0)` - Visual style of the alerts
 
-`Type A (Default+ 1.0)` - 
+`Show follows` - Should follow alerts be visible?
 
-`Type B (Default+ 2.0)` - 
+`Show subscriptions` - Should first time subscription alerts be visible?
 
+`Show Resubscriptions` - Should resub alerts be visible?
 
-`Show follows` - 
+`Show gifted subscriptions (Direct)` - Should directly gifted (e.g. Someone gifted a sub to SomeoneElse!) sub alerts be visible?
 
-`Show subscriptions` - 
+`Show gifted subscriptions (Bulk)` - Should bulk gifted (e.g. Someone gifted 10 subs!) sub alerts be visible?
 
-`Show Resubscriptions` - 
+`Show donations` - Should donation alerts be visible?
 
-`Show gifted subscriptions (Direct)` - 
+`Minimum donation amount to display` - Threshold of the donation needed for the alert to display
 
-`Show gifted subscriptions (Bulk)` - 
+`Show cheers (Bits)` - Should cheer alerts be visible?
 
-`Show donations` - 
+`Minimum cheer amount to display` - Threshold of the cheer donation needed for the alert to display
 
-`Minimum donation amount to display` - 
+`Show raids` - Should raid alerts be visible?
 
-`Show cheers (Bits)` - 
+`Alert alignment:` `Left` `Center` `Right` - Which side of the widget should the alerts be aligned to?
 
-`Minimum cheer amount to display` - 
+`Alert width:` `To 100% of widget width` `To fit alert width` - Should the alerts stretch to 100% of the width of the widget, or should they conform to the width of the alert?
 
-`Show raids` - 
+`Alert direction:` `Left` `Right` `Top` `Bottom` - The gradient direction of the alert
 
-`Alert alignment:`
+`Highlight font size: (px)` - How big should the alert highlight text be?
 
-`Left` - 
+`Highlight font weight:` - How thick should the alert highlight text be?
 
-`Center` - 
+`Highlight text spacing:` - What spacing should the alert highlight text characters have?
 
-`Right` - 
+`Highlight text transform:` `None` `lowercase` `Capitalize` `UPPERCASE` - What capitalization should the alert highlight text have?
 
+`Username highlight font size: (px)` - How big should the alert username highlight text be?
 
-`Alert width:`
+`Username highlight font weight:` - How thick should the alert username highlight text be?
 
-`To 100% of widget width` - 
+`Username highlight text spacing:` - What spacing should the alert username highlight text characters have?
 
-`To fit alert width` - 
+`Username highlight text transform:` `None` `lowercase` `Capitalize` `UPPERCASE` - What capitalization should the alert username highlight text have?
 
+`Follow color:` - Accent color of the follow alert
 
-`Alert direction:`
+`Follow text color:` - Text color of the follow alert
 
-`Left` - 
+`Sub color:` - Accent color of the sub alert
 
-`Right` - 
+`Sub text color:` - Text color of the sub alert
 
-`Top` - 
+`Tip color:` - Accent color of the tip alert
 
-`Bottom` - 
+`Tip text color:` - Text color of the tip alert
 
+`Cheer color:` - Accent color of the cheer alert
 
-`Highlight font size: (px)` - 
+`Cheer text color:` - Text color of the cheer alert
 
-`Highlight font weight:` - 
+`Raid color:` - Accent color of the raid alert
 
-`Highlight text spacing:` - 
-
-`Highlight text transform:`
-
-`None` - 
-
-`lowercase` - 
-
-`Capitalize` - 
-
-`UPPERCASE` - 
-
-
-`Username highlight font size: (px)` - 
-
-`Username highlight font weight:` - 
-
-`Username highlight text spacing:` - 
-
-`Username highlight text transform:`
-
-`None` - 
-
-`lowercase` - 
-
-`Capitalize` - 
-
-`UPPERCASE` - 
-
-
-`Follow color:` - 
-
-`Follow text color:` - 
-
-`Sub color:` - 
-
-`Sub text color:` - 
-
-`Tip color:` - 
-
-`Tip text color:` - 
-
-`Cheer color:` - 
-
-`Cheer text color:` - 
-
-`Raid color:` - 
-
-`Raid text color:` - 
+`Raid text color:` - Text color of the raid alert
 
 # Alert Text
-`Follow:` - 
+`Follow:` - The text format of the follow alert
 
-`Sub:` - 
+The only options for follow alerts:
+- usernameH - Highlighted username
+- username - The username of the user
 
-`Resub:` - 
+`Sub:` - The text format of the sub alert
 
-`Gifted sub:` - 
+`Resub:` - The text format of the resub alert
 
-`Gifted subs:` - 
+`Gifted sub:` - The text format of the gifted sub (direct) alert
 
-`Tip:` - 
+Options:
+- senderH - Highlighted sender's username
+- recipientH - Highlighted recipient's username
+- sender - The sender's username
+- recipient - The username of the recipient
 
-`Cheer:` - 
+`Gifted subs:` - The text format of the gifted subs (bulk) alert
 
-`Raid:` - 
+`Tip:` - The text format of the tip alert
+
+`Cheer:` - The text format of the cheer alert
+
+`Raid:` - The text format of the raid alert
+
+All alerts options:
+- amountH - Highlighted event amount
+- usernameH - Highlighted username
+- amount - The amount of the event
+- username - The username of the user
+
 
 # Sound
-`Follow sound` - 
+`Follow sound` `Sub sound` `Tip sound` `Cheer sound` `Raid sound` - What sound should play when an alert comes?
 
-`Follow sound volume` - 
-
-`Sub sound` - 
-
-`Sub sound volume` - 
-
-`Tip sound` - 
-
-`Tip sound volume` - 
-
-`Cheer sound` - 
-
-`Cheer sound volume` - 
-
-`Raid sound` - 
-
-`Raid sound volume` - 
+`Follow sound volume` `Sub sound volume` `Tip sound volume` `Tip sound volume` `Cheer sound volume` `Raid sound volume` - What volume should the sound be played at?
 
 # Live Preview
-`Live preview (disable before use)` - 
+`Live preview (disable before use)` - Should emulated chat messages be sent to the widget?
 
-`Regular` - 
+Use this only for the purpose of the setup. Disable before going live!
 
-`Subscriber` - 
+`Regular` - Send a message from a regular viewer
 
-`VIP` - 
+`Subscriber` - Send a message from a subscriber
 
-`Moderator` - 
+`VIP` - Send a message from a VIP
 
-`Broadcaster` - 
+`Moderator` - Send a message from a moderator
 
-`Emote Only` - 
+`Broadcaster` - Send a message from a broadcaster
 
-`Reply` - 
+`Emote Only` - Send a message with only emotes
+
+`Reply` - Send a message which will get a reply
 
 # Check for updates
-`Check for updates when the widget loads` - 
+`Check for updates when the widget loads` - Should the widget check for available updates when being loaded?
 
-`Check for updates` - 
-
-Total amount of fields: 138
+`Check for updates` - Check for updates on demand
