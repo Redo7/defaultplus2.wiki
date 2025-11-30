@@ -59,23 +59,23 @@ Here's a breakdown of what each one does:
 
 ### Message
 
-- uId - ID of the user
-- msgId - ID of the message
-- badges - All badges
-- badgeStyle - A class to dictate whether badges are visible or not. Empty string if they are, `hide` if they're not.
-- replyTo - Username of the user being replied to
-- replyBody - The message the user is replying to
-- replyIcon - Arrow icon
-- replyStyle - A class to dictate whether the reply is visible or not. Empty string if it is, `hide` if it's not
-- pronoun - The user's pronoun. `null` if unset
-- pronounStyle - A class to dictate whether the pronoun is visible or not. Empty string if it is, `hide` if it's not
-- totalMessages - The `#` of the message since the widget was loaded
-- userRole - Role of the user. Either `regular`, `subscriber`, `vip`, `moderator`, or `broadcaster`
-- roleIcon - The icon associated with the user's role. Set in fields.
-- roleIconStyle - A class to dictate whether the role icon is visible or not. Empty string if it is, `hide` if it's not
-- animationIn - The "in" animation set in fields
-- avatar - The sender's avatar
-- username - The sender's username
-- color - The sender's username color. Sourced from `usernameColorSource` in fields
-- emoteOnly - A css class. `emote-only` if the message contains only emotes, an empty string otherwise.
-- message - The message content, including emotes rendered as `<img />` tags.
+- `uId` - ID of the user
+- `msgId` - ID of the message
+- `badges` - All badges
+- `badgeStyle` - A class to dictate whether badges are visible or not. Empty string if they are, `hide` if they're not.
+- `replyTo` - Username of the user being replied to
+- `replyBody` - The message the user is replying to
+- `replyIcon` - Arrow icon
+- `replyStyle` - A class to dictate whether the reply is visible or not. Empty string if it is, `hide` if it's not
+- `pronoun` - The user's pronoun. `null` if unset
+- `pronounStyle` - A class to dictate whether the pronoun is visible or not. Empty string if it is, `hide` if it's not
+- `totalMessages` - The `#` of the message since the widget was loaded
+- `userRole` - Role of the user. Either `regular`, `subscriber`, `vip`, `moderator`, or `broadcaster`
+- `roleIcon` - The icon associated with the user's role. Set in fields.
+- `roleIconStyle` - A class to dictate whether the role icon is visible or not. Empty string if it is, `hide` if it's not
+- `animationIn` - The "in" animation set in fields
+- `avatar` - The sender's avatar
+- `username` - The sender's username
+- `color` - The sender's username color. Sourced from `usernameColorSource` in fields
+- `emoteOnly` - A css class. `emote-only` if the message contains only emotes, an empty string otherwise.
+- `message` - The message content, including emotes rendered as `<img />` tags.
