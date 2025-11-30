@@ -1,7 +1,7 @@
 # Setup
 `Select a font: (fonts.google.com)` - 
 
-`Global font size: (px)` - 
+`Global font size: (px)` - The font size which controls a lot of things. Use this as a "scale" of the widget.
 
 `User currency type:` `Code (ex. USD)` `Symbol (ex. $)` - How should the currency be displayed on tips/donations?
 
