@@ -1,5 +1,5 @@
 # Setup
-`Select a font: (fonts.google.com)` - 
+`Select a font: (fonts.google.com)` - What font from google fonts should the widget use?
 
 `Global font size: (px)` - The font size which controls a lot of things. Use this as a "scale" of the widget.
 
