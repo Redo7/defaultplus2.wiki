@@ -42,9 +42,10 @@ Inside of the HTML tab, you will find a templates tag like this:
 Create a new tag with the value you put in the fields JSON
 ```html
 <templates class="hide">
+    <!-- A lot of stuff will be here -->
     <my-custom-design>
     </my-custom-design>
-    <!-- A lot of stuff will be here -->
+    <!-- or here -->
 </templates>
 ```
 Anything you put in-between those tags will render each time the appropriate event comes.
