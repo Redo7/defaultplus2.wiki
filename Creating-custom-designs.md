@@ -55,10 +55,21 @@ Add your own HTML and CSS as you see fit.
 > [!IMPORTANT] 
 > Make sure to give your elements unique class names, so they don't overlap with ones already used by the widget (unless you want to reuse them, in which case it's fine)
 
-> [!IMPORTANT] 
-> Put this div as the direct child of your template. Without it, things like deleting messages and message animations will not work. You also shouldn't put any other direct children besides the one mentioned earlier inside your template. If you did, they would not be deleted properly when messages flow in.
 
-### ✅ Good example:
+Put this div as the direct child of your template.
+
+```html
+<div data-sender="${uId}" data-msgId="${msgId}" id="msg-${totalMessages}" class="chat-message animate__animated ${animationIn}">
+    <!-- All of your elements go in here -->
+</div>
+```
+
+> [!IMPORTANT] 
+> Without it, things like deleting messages and message animations will not work.
+>
+> You also shouldn't put any other direct children besides the one mentioned earlier inside your template. If you did, they would not be deleted properly when messages flow in.
+
+### ✅ Good usage example:
 
 ```html
 <templates class="hide">
@@ -74,7 +85,7 @@ Add your own HTML and CSS as you see fit.
 </templates>
 ```
 
-### ❌ Bad example:
+### ❌ Bad usage example:
 
 ```html
 <templates class="hide">
