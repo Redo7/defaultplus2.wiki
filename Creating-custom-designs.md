@@ -2,7 +2,7 @@
 
 You need to know HTML and CSS in order to make your own `chat message` / `alert` / `osu! embed` design
 
-`Field` or `Fields`, represents the StreamElements widget settings or the fields JSON file, depending on the context.
+`Field` or `Fields`, represents the StreamElements widget settings or the fields JSON file, depending on the context. The current value of a `field` is kept in the `Data` tab of the StreamElements editor.
 
 # Setup
 
