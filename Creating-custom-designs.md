@@ -2,6 +2,8 @@
 
 You need to know HTML and CSS in order to make your own `chat message` / `alert` / `osu! embed` design
 
+`Field` or `Fields`, represents the StreamElements widget settings or the fields JSON file, depending on the context.
+
 # Setup
 
 1. Open the StreamElements editor
@@ -53,29 +55,80 @@ It's important that you put this div as the direct child of your template. Witho
 
 # Variables
 
-To populate your template with the event data, you're gonna need to add JS template strings to your HTML template.
+To populate your template with the event data, you're gonna need to add JS template strings (`${variableName}`) to your HTML template.
 
 Here's a breakdown of what each one does:
+
+### Shared
+
+These are used by all events
+
+- `totalMessages` - The `#` of the message since the widget was loaded
+- `animationIn` - The CSS class of the "in" animation set in fields. Requires `animate__animated` class to be present as well
 
 ### Message
 
 - `uId` - ID of the user
 - `msgId` - ID of the message
+- `message` - The message content, including emotes rendered as `<img />` tags
+- `emoteOnly` - A css class. `emote-only` if the message contains only emotes, an empty string otherwise
+- `username` - The sender's username
+- `color` - The sender's username color. Sourced from `usernameColorSource` in fields
+- `avatar` - The sender's avatar
 - `badges` - All badges
-- `badgeStyle` - A class to dictate whether badges are visible or not. Empty string if they are, `hide` if they're not.
+- `badgeStyle` - A class to dictate whether badges are visible or not. Empty string if they are, `hide` if they're not
+- `userRole` - Role of the user. Either `regular`, `subscriber`, `vip`, `moderator`, or `broadcaster`
+- `roleIcon` - The icon associated with the user's role. Set in fields
+- `roleIconStyle` - A class to dictate whether the role icon is visible or not. Empty string if it is, `hide` if it's not
+- `pronoun` - The user's pronoun. `null` if unset
+- `pronounStyle` - A class to dictate whether the pronoun is visible or not. Empty string if it is, `hide` if it's not
 - `replyTo` - Username of the user being replied to
 - `replyBody` - The message the user is replying to
 - `replyIcon` - Arrow icon
 - `replyStyle` - A class to dictate whether the reply is visible or not. Empty string if it is, `hide` if it's not
-- `pronoun` - The user's pronoun. `null` if unset
-- `pronounStyle` - A class to dictate whether the pronoun is visible or not. Empty string if it is, `hide` if it's not
-- `totalMessages` - The `#` of the message since the widget was loaded
-- `userRole` - Role of the user. Either `regular`, `subscriber`, `vip`, `moderator`, or `broadcaster`
-- `roleIcon` - The icon associated with the user's role. Set in fields.
-- `roleIconStyle` - A class to dictate whether the role icon is visible or not. Empty string if it is, `hide` if it's not
-- `animationIn` - The "in" animation set in fields
-- `avatar` - The sender's avatar
+
+### Alerts
+
+- `accent` - The color from `{event name}Color` field. E.g. `followColor`
+- `text` - The text color from `{event name}TextColor` field. E.g. `followTextColor`
+- `direction` - Value of `alertDirection`. Either `left`, `right`, `top`, or `bottom`. Doesn't do anything on itself. Only used as a selector in CSS
+- `alertText` - Parsed event text from [`{event name}Text`](https://github.com/Redo7/defaultplus2/wiki/full-widget-settings-guide#alert-text) field for the current event
+
+### osu! Embeds
+
+###### General
+
+- `uId` - ID of the user
+- `msgId` - ID of the message
 - `username` - The sender's username
-- `color` - The sender's username color. Sourced from `usernameColorSource` in fields
-- `emoteOnly` - A css class. `emote-only` if the message contains only emotes, an empty string otherwise.
-- `message` - The message content, including emotes rendered as `<img />` tags.
+- `userRole` - Role of the user. Either `regular`, `subscriber`, `vip`, `moderator`, or `broadcaster`
+- `roleIcon` - The icon associated with the user's role. Set in fields
+- `scroll` - `boolean` - Should the text be scrolling? This is automatically converted depending on the width of the child compared to the parent. Should be exclusively used as:
+```html
+<overflow-text scroll="${scroll}">
+    <p class="your-class">${variable}</p>
+</overflow-text>
+```
+
+###### Fields
+
+- `stat1Text` / `stat2Text` / `stat3Text` / `stat4Text` - Value set in the corresponding field, which is then pulled from the API.
+- `stat1Icon` / `stat2Icon` / `stat3Icon` / `stat4Icon` - Icon associated with the value set in the corresponding `stat#Text` field
+
+###### Direct beatmap data (osu!APIv2)
+
+- `difficulty` - Star Rating
+- `status` - Ranked status
+- `total_length` - Length of the song
+- `diff_name` - Difficulty name
+- `accuracy` - Overall Difficulty (not star rating!)
+- `ar` - Approach Rate
+- `bpm` - BPM (beats per minute) of the song
+- `cs` - Circle Size
+- `hp` - HP Drain
+- `max_combo` - Max achievable combo
+- `artist` - Song artist
+- `title` - Song title
+- `thumbnail` - Square cover image
+- `background` - Wide cover image
+- `mapper` - Beatmapset owner
