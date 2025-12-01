@@ -58,15 +58,23 @@ Add your own HTML and CSS as you see fit.
 > [!IMPORTANT] 
 > Put this div as the direct child of your template. Without it, things like deleting messages and message animations will not work. You also shouldn't put any other direct children besides the one mentioned earlier inside your template. If you did, they would not be deleted properly when messages flow in.
 
-```html
-<div data-sender="${uId}" data-msgId="${msgId}" id="msg-${totalMessages}" class="chat-message animate__animated ${animationIn}">
-    <!-- all of your contents go here -->
-</div>
-```
+<templates class="hide">
+    <!-- A lot of stuff will be here -->
+    <my-custom-design>
+        <div data-sender="${uId}" data-msgId="${msgId}" id="msg-${totalMessages}" class="chat-message animate__animated ${animationIn}">
+            <!-- all of your contents go here -->
+        </div>
+    </my-custom-design>
+    <!-- or here -->
+</templates>
 
 # Variables
 
-To populate your template with the event data, you're gonna need to add JS template strings (`${variableName}`) to your HTML template.
+To use event data inside your template, you need to use this format `${variableName}`, just like in this example:
+
+```html
+<ranked-status class="${status}">${status}</ranked-status>
+```
 
 Here's a breakdown of what each one does:
 
