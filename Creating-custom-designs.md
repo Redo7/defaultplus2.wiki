@@ -58,19 +58,40 @@ Add your own HTML and CSS as you see fit.
 > [!IMPORTANT] 
 > Put this div as the direct child of your template. Without it, things like deleting messages and message animations will not work. You also shouldn't put any other direct children besides the one mentioned earlier inside your template. If you did, they would not be deleted properly when messages flow in.
 
+### ✅ Good example:
+
+```html
 <templates class="hide">
     <!-- A lot of stuff will be here -->
     <my-custom-design>
         <div data-sender="${uId}" data-msgId="${msgId}" id="msg-${totalMessages}" class="chat-message animate__animated ${animationIn}">
-            <!-- all of your contents go here -->
+            <p>${username}</p>
+            <p>${message}</p>
+            <!-- All elements inside the only child of the template ✅ -->
         </div>
     </my-custom-design>
     <!-- or here -->
 </templates>
+```
+
+### ❌ Bad example:
+
+```html
+<templates class="hide">
+    <!-- A lot of stuff will be here -->
+    <my-custom-design>
+        <p>${username}</p> <!-- Element inside the template, but outside the div ❌ -->
+        <div data-sender="${uId}" data-msgId="${msgId}" id="msg-${totalMessages}" class="chat-message animate__animated ${animationIn}">
+            <p>${message}</p>            
+        </div>
+    </my-custom-design>
+    <!-- or here -->
+</templates>
+```
 
 # Variables
 
-To use event data inside your template, you need to use this format `${variableName}`, just like in this example:
+To use event data inside your template, you need to use the `${variableName}` format, just like in this example:
 
 ```html
 <ranked-status class="${status}">${status}</ranked-status>
