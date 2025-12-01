@@ -104,7 +104,7 @@ These are used by all events
 - `username` - The sender's username
 - `userRole` - Role of the user. Either `regular`, `subscriber`, `vip`, `moderator`, or `broadcaster`
 - `roleIcon` - The icon associated with the user's role. Set in fields
-- `scroll` - `boolean` - Should the text be scrolling? This is automatically converted depending on the width of the child compared to the parent. Should be exclusively used as:
+- `scroll` - `boolean` - Should the text be scrolling? The `true` or `false` value is automatically assigned depending on the width of the child compared to the parent. Should be exclusively used as:
 ```html
 <overflow-text scroll="${scroll}">
     <p class="your-class">${variable}</p>
