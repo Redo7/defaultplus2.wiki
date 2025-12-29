@@ -87,6 +87,8 @@ This applies the animation set in `Animation out`
 
 `Message content alignment:` `Left` `Center` `Right` - Which side of the message should its contents align to?
 
+`Message corner radius:` - The corner rounding of the chat message
+
 `Show replies` - Should replies be visible?
 
 `Role BG color:` - The background color of the role icon area
@@ -219,6 +221,45 @@ Options:
 
 `Alert direction:` `Left` `Right` `Top` `Bottom` - The gradient direction of the alert
 
+`Alert corner radius:` - The corner rounding of the alert
+
+# Alert Text
+`Follow:` - The text format of the follow alert
+
+The only options for follow alerts:
+- usernameH - Highlighted username
+- username - The username of the user
+
+`Sub:` - The text format of the sub alert
+
+`Resub:` - The text format of the resub alert
+
+`Gifted sub:` - The text format of the gifted sub (direct) alert
+
+Options:
+- senderH - Highlighted sender's username
+- recipientH - Highlighted recipient's username
+- sender - The sender's username
+- recipient - The username of the recipient
+
+`Gifted subs:` - The text format of the gifted subs (bulk) alert
+
+`Tip:` - The text format of the tip alert
+
+`Cheer:` - The text format of the cheer alert
+
+`Raid:` - The text format of the raid alert
+
+All alerts options:
+- amountH - Highlighted event amount
+- usernameH - Highlighted username
+- amount - The amount of the event
+- username - The username of the user
+
+# Alert Type A Settings / Alert Type B Settings
+
+###### These settings only apply to their respective alert, set in the `Alert style:` field
+
 `Highlight font size: (px)` - How big should the alert highlight text be?
 
 `Highlight font weight:` - How thick should the alert highlight text be?
@@ -254,40 +295,6 @@ Options:
 `Raid color:` - Accent color of the raid alert
 
 `Raid text color:` - Text color of the raid alert
-
-# Alert Text
-`Follow:` - The text format of the follow alert
-
-The only options for follow alerts:
-- usernameH - Highlighted username
-- username - The username of the user
-
-`Sub:` - The text format of the sub alert
-
-`Resub:` - The text format of the resub alert
-
-`Gifted sub:` - The text format of the gifted sub (direct) alert
-
-Options:
-- senderH - Highlighted sender's username
-- recipientH - Highlighted recipient's username
-- sender - The sender's username
-- recipient - The username of the recipient
-
-`Gifted subs:` - The text format of the gifted subs (bulk) alert
-
-`Tip:` - The text format of the tip alert
-
-`Cheer:` - The text format of the cheer alert
-
-`Raid:` - The text format of the raid alert
-
-All alerts options:
-- amountH - Highlighted event amount
-- usernameH - Highlighted username
-- amount - The amount of the event
-- username - The username of the user
-
 
 # Sound
 `Follow sound` `Sub sound` `Tip sound` `Cheer sound` `Raid sound` - What sound should play when an alert comes?
