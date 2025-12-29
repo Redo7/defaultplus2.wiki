@@ -140,8 +140,6 @@ These are used by all events
 
 ### Alerts
 
-- `accent` - The color from `{event name}Color` field. E.g. `followColor`
-- `text` - The text color from `{event name}TextColor` field. E.g. `followTextColor`
 - `direction` - Value of `alertDirection`. Either `left`, `right`, `top`, or `bottom`. Doesn't do anything on itself. Only used as a selector in CSS
 - `alertText` - Parsed event text from [`{event name}Text`](https://github.com/Redo7/defaultplus2/wiki/full-widget-settings-guide#alert-text) field for the current event
 
